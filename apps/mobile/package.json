@@ -68,7 +68,7 @@
 		"expo-web-browser": "~58.0.7",
 		"fractional-indexing": "^4.0.0",
 		"he": "^1.2.0",
-		"hono": "~4.13.16",
+		"hono": "~4.13.26",
 		"immer": "~11.1.23",
 		"jszip": "^3.10.2",
 		"lottie-react-native": "~7.5.0",
